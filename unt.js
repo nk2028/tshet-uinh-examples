@@ -42,7 +42,7 @@ if (!音韻地位) {
     }],
     ['字母有降部時的RTR', 1, {
       hidden: !currRTR,
-      text: isZH ? '字母有降部時 RTR 符號加在' : 'For Symbols with Descenders Place RTR Diacritic',
+      text: isZH ? '字母有降部時 RTR 符號加在' : 'For Symbols with Descenders, Place RTR Diacritic',
       options: [
         { text: isZH ? '上方，如 p᫡' : 'Above, e.g. [p᫡]', value: '᫡' },
         { text: isZH ? '下方，如 p̙' : 'Below, e.g. [p̙]', value: '̙' },
@@ -92,7 +92,7 @@ if (!音韻地位) {
     }],
 
     isZH ? '其　他' : 'Misc',
-    ['支韻', [2, 'ie̯', 'ie', 'e'], {
+    ['支韻', [3, 'ie̯', 'ie', 'e'], {
       text: isZH ? null : '支 Zhī Rhyme',
     }],
     ['微韻合口', [2, 'wɨj', 'uj'], {
