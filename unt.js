@@ -2,7 +2,7 @@
  * unt’s Qieyun Reconstruction
  *
  * 出處 Source:
- * Wang, Tianheng & Xun Gong. 2026. Reconstructing pharyngealized vowels for *Qieyun* Division II in Middle Chinese. Diachronica. https://doi.org/10.1075/dia.25018.wan
+ * Wang, Tianheng & Xun Gong. 2026. Reconstructing pharyngealized vowels for *Qieyun* Division II in Middle Chinese. Diachronica 43(4). 505–553. https://doi.org/10.1075/dia.25018.wan
  *
  * 過往 unt 擬音（切韻擬音 L、切韻擬音 J、切韻通俗擬音、切韻朗讀音）已移入「unt 過往擬音」推導方案，不建議使用
  * Previous versions of unt’s reconstruction have been moved to the derivation scheme “unt’s Legacy Reconstructions” and are no longer recommended for use
@@ -42,7 +42,7 @@ if (!音韻地位) {
     }],
     ['字母有降部時的RTR', 1, {
       hidden: !currRTR,
-      text: isZH ? '字母有降部時 RTR 符號加在' : 'For Symbols with Descenders Place RTR Diacritic',
+      text: isZH ? '字母有降部時 RTR 符號加在' : 'For Symbols with Descenders, Place RTR Diacritic',
       options: [
         { text: isZH ? '上方，如 p᫡' : 'Above, e.g. [p᫡]', value: '᫡' },
         { text: isZH ? '下方，如 p̙' : 'Below, e.g. [p̙]', value: '̙' },
@@ -92,7 +92,7 @@ if (!音韻地位) {
     }],
 
     isZH ? '其　他' : 'Misc',
-    ['支韻', [2, 'ie̯', 'ie', 'e'], {
+    ['支韻', [3, 'ie̯', 'ie', 'e'], {
       text: isZH ? null : '支 Zhī Rhyme',
     }],
     ['微韻合口', [2, 'wɨj', 'uj'], {
