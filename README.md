@@ -62,6 +62,7 @@ console.log(推導白一平轉寫(當前音韻地位)); // => "ʔæp"
 - 推導上海話 (Extrapolated Shanghainese): `zaonhe.js`
 - 推導香港客家話 (Extrapolated Hong Kong Hakka): `hionggong.js`
 - 推導梅州大埔客家話 (Extrapolated Meizhou Taibu Hakka): `taibu.js`
+- 推導梅州五華客家話 (Extrapolated Meizhou Wuhua Hakka): `ngfa.js`
 
 **人造音系 artificial phonological system**
 
