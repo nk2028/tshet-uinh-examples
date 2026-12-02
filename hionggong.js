@@ -243,7 +243,11 @@ function 推導(白讀) {
 }
 
 function 轉臺灣客拼({ 聲母, 韻母, 聲調 }) {
-  // 保留 y 聲母（[ʝ/j]）以區分流攝一等 iu 與三等 yiu；入聲韻尾改作 -b/-d/-g。
+  // 臺灣客拼不設 y 聲母：齊齒歸零聲母並還原 i 介音（yit → id、yiu → iu、ya → ia、yen → ien、yung → iung）；入聲韻尾改作 -b/-d/-g。
+  if (聲母 === 'y') {
+    聲母 = '';
+    if (!韻母.startsWith('i')) 韻母 = 'i' + 韻母;
+  }
   韻母 = 韻母.replace(/[ptk]$/, c => ({ p: 'b', t: 'd', k: 'g' }[c]));
   return { 聲母, 韻母, 聲調 };
 }
