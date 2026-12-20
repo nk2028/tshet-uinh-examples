@@ -33,6 +33,7 @@ console.log(推導白一平轉寫(當前音韻地位)); // => "ʔæp"
 
 - 切韻拼音 (Tshet-uinh Phonetic Alphabet): `tupa.js`
 - 白一平轉寫 (Baxter’s Transcription): `baxter.js`
+- 隋語拼音 (Phonetic Transcription for Chinese in the Sui Dynasty): `zyepreng.js`
 
 **切韻音系擬音 reconstruction of the Qieyun system**
 
