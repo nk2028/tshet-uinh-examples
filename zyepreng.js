@@ -1,4 +1,5 @@
 /* 隋拼
+ *
  * 完全重寫原來的推導程式碼，不再依賴音韻地位編碼，以便維護。
  * @author 橘盧伽 (kytlogia，又 Magnezone462) (JavaScript: Eve Trudy)
  * 原始方案來源：
