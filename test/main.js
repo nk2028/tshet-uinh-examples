@@ -30,6 +30,7 @@ const testCases = [
   ['taibu', 'shau3'],
   ['ayaka_v8', 'seu'],
   ['yec_en_hua', 'A'],
+  ['zyepreng', 'shiéu'],
 ];
 
 const directorySchemata = new Set(readdirSync('.').flatMap(file => file !== (file = file.replace(/\.js$/, '')) && !file.endsWith('.config') ? [file] : []));
