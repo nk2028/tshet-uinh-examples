@@ -28,6 +28,7 @@ const testCases = [
   ['zaonhe', 'sɔ̄'],
   ['hionggong', 'sau3'],
   ['taibu', 'shau3'],
+  ['ngfa', 'shau3'],
   ['ayaka_v8', 'seu'],
   ['yec_en_hua', 'A'],
 ];
